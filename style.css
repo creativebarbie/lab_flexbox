@@ -1,0 +1,185 @@
+/* Reset */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Body */
+
+body{
+  background-color: #efefef;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  padding: 40px;
+}
+
+section{
+  margin-bottom: 60px;
+}
+
+h2{
+  margin-bottom: 20px;
+
+  font-weight: normal;
+
+  color: #333;
+}
+
+
+/* Contenedores */
+
+.composicion{
+  background-color: #f5f5f5;
+
+  border-radius: 12px;
+
+  padding: 10px;
+
+  min-height: 300px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+/* Cajas */
+
+.caja{
+  color: white;
+
+  font-size: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Colores */
+
+.c1{ background: #28b7a3; }
+.c2{ background: #3b93d1; }
+.c3{ background: #9b59b6; }
+.c4{ background: #34495e; }
+.c5{ background: #f1c40f; }
+.c6{ background: #e67e22; }
+.c7{ background: #e74c3c; }
+.c8{ background: #bdc3c7; }
+.c9{ background: #2ecc71; }
+.c10{ background: #16a085; }
+
+
+/* Composición 1 */
+
+.composicion-1{
+  display: flex;
+
+  border: 5px solid red;
+}
+
+.composicion-1 .caja{
+  width: 40px;
+  height: 600px;
+}
+
+
+/* Composición 2 */
+
+.composicion-2{
+  display: flex;
+  flex-direction: column;
+
+  gap: 0;
+}
+
+.fila{
+  display: flex;
+}
+
+.fila .caja{
+  flex: 1;
+
+  height: 80px;
+}
+
+.fila-centro{
+  display: flex;
+  justify-content: center;
+}
+
+.fila-centro .c10{
+  width: 33.3%;
+  height: 80px;
+}
+
+
+/* Composición 3 */
+
+.composicion-3{
+  border: 5px solid goldenrod;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  min-height: 600px;
+}
+
+
+/* Parte superior */
+
+.top{
+  display: flex;
+
+  align-items: flex-start;
+}
+
+.top .caja{
+  width: 90px;
+  height: 70px;
+}
+
+
+/* Caja grande */
+
+.grande{
+  height: 500px !important;
+}
+
+
+/* Espacios */
+
+.espacio{
+  flex: 1;
+}
+
+
+/* Centro */
+
+.centro{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.centro .c6{
+  width: 90px;
+  height: 70px;
+}
+
+
+/* Bottom */
+
+.bottom{
+  display: flex;
+  justify-content: flex-end;
+}
+
+.bottom .c9{
+  width: 90px;
+  height: 90px;
+}
